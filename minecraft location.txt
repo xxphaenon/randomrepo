@@ -1,0 +1,10 @@
+house: 173 64 -13
+overwold location of portal: -363 70 -51
+mansion: 3039 74 -690
+
+
+
+Git bash
+MYSQL WORKBENCH
+SQLITE
+WORKBENCH
